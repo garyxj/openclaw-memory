@@ -1,0 +1,3 @@
+[submodule "awesome-openclaw-usecases"]
+	path = awesome-openclaw-usecases
+	url = https://github.com/hesamsheikh/awesome-openclaw-usecases.git
