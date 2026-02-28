@@ -113,6 +113,13 @@
 
 ---
 
+## GitHub 仓库
+
+- **URL**: https://github.com/garyxj/openclaw-memory
+- **所有者**: garyxj
+- **创建时间**: 2026-02-28
+- **状态**: ✅ 已连接并推送
+
 ## Cron Jobs 汇总
 
 | Cron Job ID | 名称 | 时间 | 状态 |

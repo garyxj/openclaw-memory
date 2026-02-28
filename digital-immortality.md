@@ -14,7 +14,7 @@
 - 恢复SOPs和长期知识
 
 ## 仓库信息
-- 仓库：需要创建（建议：openclaw-memory-backup）
+- 仓库：https://github.com/garyxj/openclaw-memory.git
 - 路径：C:\Users\jia.xu\.openclaw\workspace（作为git仓库）
 
 ## Cron Job
